@@ -2,7 +2,7 @@
   "techPills": [
   
 {
-  "text": "Lo sapevi che puoi eseguire comandi Git in un'altra cartella senza doverti spostare con `cd`? Basta usare `git -C nome_cartella comando`! Ad esempio, `git -C mio_progetto status` mostra lo stato del repository, mentre `git -C mio_progetto pull` lo aggiorna. Particolarmente utile negli script che gestiscono pi\u00f9 repository!",
+  "text": "Lo sapevi che puoi eseguire comandi Git in un'altra cartella senza doverti spostare con `cd`?\n\nBasta usare `git -C nome_cartella comando`!\n\nAd esempio, `git -C mio_progetto status` mostra lo stato del repository, mentre `git -C mio_progetto pull` lo aggiorna.\n\nParticolarmente utile negli script che gestiscono più repository!",
   "tags": [
     "git",
     "linux",
@@ -13,11 +13,11 @@
   ]
 },
     {
-      "text": "Ti serve salvare qualche dato online senza creare un database? Prova MantleDB (https://mantledb.sh): un servizio gratuito utilizzabile tramite API REST, senza registrazione o autenticazione. Puoi salvare un JSON con curl -X POST https://mantledb.sh/v2/{namespace}/{path} -H 'Content-Type: application/json' -d '{\"ciao\":\"Ciao\"}' e recuperarlo con curl https://mantledb.sh/v2/{namespace}/{path}. Namespace e path li scegli tu! Ideale per test, prototipi e piccoli stati persistenti. Attenzione: i namespace non protetti sono pubblici, quindi evita dati sensibili.",
+      "text": "Ti serve salvare qualche dato online senza creare un database?\n\nProva MantleDB (https://mantledb.sh): un servizio gratuito utilizzabile tramite API REST, senza registrazione o autenticazione.\n\nPuoi salvare un JSON con \n\n```bash\ncurl -X POST https://mantledb.sh/v2/{namespace}/{path} -H 'Content-Type: application/json' -d '{\"ciao\":\"Ciao\"}'\n```\n\n e recuperarlo con `curl https://mantledb.sh/v2/{namespace}/{path}`. Namespace e path li scegli tu!\n\nIdeale per test, prototipi e piccoli stati persistenti.\n\nAttenzione: i namespace non protetti sono pubblici, quindi evita dati sensibili.",
       "tags": ["database", "api", "rest", "json", "sviluppo", "tools"]
     },
     {
-      "text": "Vuoi cambiare l'autore di tutti i commit di un repository Git, incluso quello iniziale? Usa `git rebase -r --root --exec 'git commit --amend --no-edit --author=\"Nome Cognome <email@dominio.com>\"'`. Il comando riscrive la cronologia preservando i merge commit grazie a `-r`. Attenzione: cambia gli hash dei commit e può richiedere un force push!",
+      "text": "Vuoi cambiare l'autore di tutti i commit di un repository Git, incluso quello iniziale?\n\nUsa `git rebase -r --root --exec 'git commit --amend --no-edit --author=\"Nome Cognome <email@dominio.com>\"'`.\n\nIl comando riscrive la cronologia preservando i merge commit grazie a `-r`.\n\nAttenzione: cambia gli hash dei commit e può richiedere un force push!",
       "tags": [
         "git",
         "rebase",
@@ -12273,7 +12273,7 @@
       "tags": ["xdotool", "linux", "mouse"]
     },
     {
-      "text": "xdotool funziona solo con il server X e non con Wayland, quindi su molte sessioni GNOME (es. Fedora) non funziona.",
+      "text": "xdotool funziona solo con il server X e non con Wayland, quindi su molte sessioni GNOME (es.\n\nFedora) non funziona.",
       "tags": ["xdotool", "x11", "wayland"]
     },
     {
@@ -13133,7 +13133,7 @@
       "tags": ["linux", "teams", "electron"]
     },
     {
-      "text": "`zap install --github --from utente/repo` installa un'applicazione (es. AppImage) direttamente da una repository GitHub.",
+      "text": "`zap install --github --from utente/repo` installa un'applicazione (es.\n\nAppImage) direttamente da una repository GitHub.",
       "tags": ["linux", "zap", "appimage"]
     },
     {
@@ -21393,7 +21393,7 @@
       "tags": ["claude", "terminale", "linux", "windows", "macosx"]
     },
     {
-      "text": "con `jq -a . file.json` puoi formattare un JSON convertendo automaticamente tutti i caratteri non ASCII in sequenze Unicode (`\\uXXXX`). Accenti, caratteri cinesi e simboli vengono 'escapati' senza alterare i dati! Ideale per normalizzare file JSON e renderli compatibili con ambienti che richiedono solo caratteri ASCII.",
+      "text": "con `jq -a . file.json` puoi formattare un JSON convertendo automaticamente tutti i caratteri non ASCII in sequenze Unicode (`\\uXXXX`).\n\nAccenti, caratteri cinesi e simboli vengono 'escapati' senza alterare i dati!\n\nIdeale per normalizzare file JSON e renderli compatibili con ambienti che richiedono solo caratteri ASCII.",
       "tags": ["json", "jq", "linux", "terminale", "unicode", "programmazione"]
     }
   ]
